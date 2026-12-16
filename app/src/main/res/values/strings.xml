@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">تحدي اللهجات</string>
+    <string name="app_full_title">تحدي اللهجات الخليجية</string>
+    <string name="app_subtitle">هل تفهم كلام الخليج؟</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_challenges">التحديات</string>
+    <string name="nav_encyclopedia">الموسوعة</string>
+    <string name="nav_profile">إنجازاتي</string>
+    <string name="start_random_play">ابدأ التحدي العشوائي</string>
+    <string name="all_countries">جميع دول الخليج</string>
+    <string name="sound_on">المؤثرات الصوتية مفعلة</string>
+    <string name="sound_off">المؤثرات الصوتية صامتة</string>
+    <string name="next_question">العبارة التالية</string>
+    <string name="finish_round">عرض النتيجة</string>
+    <string name="sponsored_ad_badge">إعلان ممول</string>
+    <string name="sponsored_ad_cta">زيارة العرض (إعلان)</string>
+    <string name="sponsored_ad_dismiss">إغلاق الإعلان</string>
+    <string name="sponsored_ad_open_error">تعذر فتح المتصفح لعرض الإعلان</string>
+</resources>

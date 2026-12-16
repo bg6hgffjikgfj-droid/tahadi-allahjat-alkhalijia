@@ -1,0 +1,6 @@
+{
+  "name": "تحدي اللهجات",
+  "description": "لعبة تحدي اللهجات الخليجية لاختبار معرفتك بلهجات دول مجلس التعاون الخليجي الست عبر 120 عبارة ومستويات وتحديات يومية وألقاب.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
