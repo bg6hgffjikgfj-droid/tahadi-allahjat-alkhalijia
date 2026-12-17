@@ -1,0 +1,11 @@
+{
+  "name": "gulf-dialects-challenge-web",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "تحدي اللهجات الخليجية – نسخة الويب التفاعلية PWA القابلة للنشر على GitHub وNetlify",
+  "scripts": {
+    "serve": "python3 -m http.server 8080 --directory web",
+    "test:web": "node --test web/tests/catalog.test.mjs"
+  }
+}
